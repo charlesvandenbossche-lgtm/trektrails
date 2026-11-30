@@ -158,5 +158,10 @@
   "w": 1600,
   "h": 1100,
   "note": "The main waymarked line as mapped in OpenStreetMap; the network has more variants than shown here."
+ },
+ "w-trek": {
+  "w": 1600,
+  "h": 1100,
+  "note": "Grey is an out-and-back from Paine Grande, as are the Británico and Base Torres lookouts. Pudeto is where the catamaran across Lago Pehoé leaves."
  }
 }

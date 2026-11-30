@@ -1,0 +1,12 @@
+{"slug": "w-trek", "box": 0.03, "snap": 1.0, "network": true, "local": false, "ratio": [0.5, 2.2],
+ "stops": [
+  {"name": "Paine Grande", "lat": -51.0727, "lon": -73.0938, "q": "zzz-no-match"},
+  {"name": "Grey", "lat": -51.0082, "lon": -73.1760, "q": "zzz-no-match"},
+  {"name": "Italiano", "lat": -51.0269, "lon": -73.0404, "q": "zzz-no-match"},
+  {"name": "Britanico", "lat": -50.9827, "lon": -73.0538, "q": "zzz-no-match"},
+  {"name": "Frances", "lat": -51.0261, "lon": -73.0273, "q": "zzz-no-match"},
+  {"name": "Cuernos", "lat": -51.0239, "lon": -72.9854, "q": "zzz-no-match"},
+  {"name": "Chileno", "lat": -50.9572, "lon": -72.9107, "q": "zzz-no-match"},
+  {"name": "Base Torres", "lat": -50.9427, "lon": -72.9497, "q": "zzz-no-match"},
+  {"name": "Welcome Center", "lat": -50.9652, "lon": -72.8635, "q": "zzz-no-match"}],
+ "stages": [["Paine Grande","Grey"],["Grey","Paine Grande"],["Paine Grande","Italiano"],["Italiano","Britanico"],["Britanico","Italiano"],["Italiano","Frances"],["Frances","Cuernos"],["Cuernos","Chileno"],["Chileno","Base Torres"],["Base Torres","Chileno"],["Chileno","Welcome Center"]]}

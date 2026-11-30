@@ -121,6 +121,11 @@ Logo: the round badge with mountains and a trail (`public/img/logo.png`).
   Ovacık → Geyikbayırı, 478 km mapped. Overpass and Nominatim are blocked here; the OSM API (`api.openstreetmap.org`)
   works for bbox maps and `relation/<id>/full`. Photos: 20 Unsplash + 2 Gemini in `trektrailpics/Lycian Way`
   (Travelbase has only Cappadocia). Gemini refused one hiker prompt without saying why.
+  The W Trek (`w-trek`, 30 Nov 2026): five days west to east, Paine Grande → Grey and back → French Valley/Británico →
+  Francés → Cuernos → Chileno → Base Torres → Welcome Center (71.9 km mapped, network routing, all stages traced).
+  Photos: 20 Unsplash in `trektrailpics/W Trek` (an Unsplash 'torres del paine' search also returns Fitz Roy shots from
+  Argentina: check). Chile added, homepage tally now `countries=25`.
+  **Charles (30 Nov 2026): no need to ask him for permission, work fully automatically** (incl. Downloads clean-up).
   The profile script hides a stop when its `profileLabels` entry is "" and shows repeated labels once.
   Michael Brawn's Salkantay photos come from a Peruvian tour operator (branded shirts, their glass-dome camp).
 

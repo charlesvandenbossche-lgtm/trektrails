@@ -1,0 +1,178 @@
+{
+ "slug": "w-trek",
+ "title": "The W Trek",
+ "titleLines": [
+  "The",
+  "W Trek"
+ ],
+ "geo": "geo/w-trek.json",
+ "autoPeaks": 0,
+ "autoTowns": 0,
+ "glyphs": 7,
+ "borders": false,
+ "legendLabel": "The W Trek",
+ "size": [
+  1600,
+  1100
+ ],
+ "titleCorner": "SW",
+ "stops": [
+  {
+   "name": "Paine Grande",
+   "lat": -51.0727,
+   "lon": -73.0938,
+   "type": "start",
+   "label": "Paine Grande · start"
+  },
+  {
+   "name": "Grey",
+   "lat": -51.0082,
+   "lon": -73.176,
+   "label": "Refugio Grey"
+  },
+  {
+   "name": "Italiano",
+   "lat": -51.0269,
+   "lon": -73.0404,
+   "label": "Italiano",
+   "labelPos": "S"
+  },
+  {
+   "name": "Britanico",
+   "lat": -50.9827,
+   "lon": -73.0538,
+   "label": "Mirador Británico"
+  },
+  {
+   "name": "Frances",
+   "lat": -51.0261,
+   "lon": -73.0273,
+   "label": "Francés",
+   "labelPos": "SE"
+  },
+  {
+   "name": "Cuernos",
+   "lat": -51.0239,
+   "lon": -72.9854,
+   "label": "Los Cuernos",
+   "labelPos": "S"
+  },
+  {
+   "name": "Chileno",
+   "lat": -50.9572,
+   "lon": -72.9107,
+   "label": "Chileno"
+  },
+  {
+   "name": "Base Torres",
+   "lat": -50.9427,
+   "lon": -72.9497,
+   "label": "Base Torres 870 m",
+   "labelPos": "NW"
+  },
+  {
+   "name": "Welcome Center",
+   "lat": -50.9652,
+   "lon": -72.8635,
+   "type": "end",
+   "label": "Welcome Center · finish",
+   "labelPos": "S"
+  }
+ ],
+ "legs": [
+  {
+   "from": "Paine Grande",
+   "to": "Grey",
+   "label": "Day 1 · 10.7 km"
+  },
+  {
+   "from": "Grey",
+   "to": "Paine Grande",
+   "chip": false
+  },
+  {
+   "from": "Paine Grande",
+   "to": "Italiano",
+   "label": "Day 3 · 20.4 km"
+  },
+  {
+   "from": "Italiano",
+   "to": "Britanico",
+   "chip": false
+  },
+  {
+   "from": "Britanico",
+   "to": "Italiano",
+   "chip": false
+  },
+  {
+   "from": "Italiano",
+   "to": "Frances",
+   "chip": false
+  },
+  {
+   "from": "Frances",
+   "to": "Cuernos",
+   "chip": false
+  },
+  {
+   "from": "Cuernos",
+   "to": "Chileno",
+   "label": "Day 4 · 15.6 km"
+  },
+  {
+   "from": "Chileno",
+   "to": "Base Torres",
+   "label": "Day 5 · 14.5 km"
+  },
+  {
+   "from": "Base Torres",
+   "to": "Chileno",
+   "chip": false
+  },
+  {
+   "from": "Chileno",
+   "to": "Welcome Center",
+   "chip": false
+  }
+ ],
+ "places": [
+  {
+   "kind": "peak",
+   "name": "Paine Grande",
+   "ele": "2,884 m",
+   "lat": -50.9951,
+   "lon": -73.0867
+  },
+  {
+   "kind": "peak",
+   "name": "Torre Central",
+   "lat": -50.9497,
+   "lon": -72.9875
+  },
+  {
+   "kind": "minor",
+   "name": "Grey Glacier",
+   "lat": -50.974,
+   "lon": -73.2108
+  },
+  {
+   "kind": "town",
+   "name": "Pudeto (boat)",
+   "lat": -51.0958,
+   "lon": -72.9834,
+   "labelPos": "S"
+  }
+ ],
+ "profileLabels": {
+  "Paine Grande": "Paine Grande",
+  "Grey": "Grey",
+  "Italiano": "",
+  "Britanico": "Británico",
+  "Frances": "Francés",
+  "Cuernos": "Cuernos",
+  "Chileno": "Chileno",
+  "Base Torres": "Base Torres",
+  "Welcome Center": "Welcome Center"
+ }
+}
