@@ -168,5 +168,10 @@
   "w": 1600,
   "h": 820,
   "note": "Each walking day is a separate trail; short drives link the trailheads. Pico da Vara is climbed from Santo António de Nordestinho."
+ },
+ "sao-miguel-traverse": {
+  "w": 1600,
+  "h": 820,
+  "note": "Solid line: walking. Dotted line: bus or taxi (Pico do Carvão to Caldeira Velha via Ponta Delgada, and Faial da Terra to the Pico da Vara trailhead via Nordeste)."
  }
 }

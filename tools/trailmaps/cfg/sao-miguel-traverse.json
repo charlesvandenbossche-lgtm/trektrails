@@ -1,0 +1,340 @@
+{
+ "slug": "sao-miguel-traverse",
+ "title": "The São Miguel Traverse",
+ "titleLines": [
+  "The São Miguel",
+  "Traverse"
+ ],
+ "geo": "geo/sao-miguel-traverse.json",
+ "autoPeaks": 0,
+ "autoTowns": 0,
+ "glyphs": 7,
+ "borders": false,
+ "legendLabel": "Walking",
+ "transferLabel": "Transfer (bus or taxi)",
+ "size": [
+  1600,
+  820
+ ],
+ "titleCorner": "SW",
+ "stops": [
+  {
+   "name": "Mosteiros",
+   "lat": 37.8905,
+   "lon": -25.8203,
+   "label": "1 · Mosteiros",
+   "labelPos": "W",
+   "type": "start"
+  },
+  {
+   "name": "SeteCidades",
+   "lat": 37.8628,
+   "lon": -25.7914,
+   "label": "Sete Cidades",
+   "labelPos": "E"
+  },
+  {
+   "name": "RimW",
+   "lat": 37.8744,
+   "lon": -25.8025,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "RimN",
+   "lat": 37.8816,
+   "lon": -25.7784,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Canario",
+   "lat": 37.8457,
+   "lon": -25.7623,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Empadadas",
+   "lat": 37.8251,
+   "lon": -25.7478,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Carvao",
+   "lat": 37.8218,
+   "lon": -25.7389,
+   "label": "2 · Pico do Carvão",
+   "labelPos": "S"
+  },
+  {
+   "name": "CaldeiraVelha",
+   "lat": 37.7815,
+   "lon": -25.4995,
+   "label": "3 · Caldeira Velha",
+   "labelPos": "N"
+  },
+  {
+   "name": "Fogo",
+   "lat": 37.7647,
+   "lon": -25.4813,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Praia",
+   "lat": 37.7324,
+   "lon": -25.4698,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "VilaFranca",
+   "lat": 37.7172,
+   "lon": -25.4335,
+   "label": "",
+   "labelPos": "S",
+   "hidden": true
+  },
+  {
+   "name": "Congro",
+   "lat": 37.7572,
+   "lon": -25.4089,
+   "label": "4 · Congro",
+   "labelPos": "S"
+  },
+  {
+   "name": "FurnasLake",
+   "lat": 37.7614,
+   "lon": -25.3326,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Furnas",
+   "lat": 37.7723,
+   "lon": -25.3127,
+   "label": "5 · Furnas",
+   "labelPos": "N"
+  },
+  {
+   "name": "Povoacao",
+   "lat": 37.7476,
+   "lon": -25.2462,
+   "label": "",
+   "labelPos": "S",
+   "hidden": true
+  },
+  {
+   "name": "Faial",
+   "lat": 37.7417,
+   "lon": -25.2028,
+   "label": "6 · Faial da Terra",
+   "labelPos": "S"
+  },
+  {
+   "name": "Prego",
+   "lat": 37.7553,
+   "lon": -25.2103,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "PicoVara",
+   "lat": 37.8095,
+   "lon": -25.2112,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "VaraStart",
+   "lat": 37.8343,
+   "lon": -25.2174,
+   "label": "7 · Pico da Vara",
+   "labelPos": "W"
+  },
+  {
+   "name": "Nordeste",
+   "lat": 37.8326,
+   "lon": -25.1471,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Arnel",
+   "lat": 37.8236,
+   "lon": -25.1361,
+   "label": "Ponta do Arnel · finish",
+   "labelPos": "S",
+   "type": "end"
+  },
+  {
+   "name": "Sanguinho",
+   "lat": 37.7489,
+   "lon": -25.2058,
+   "label": "",
+   "hidden": true
+  }
+ ],
+ "legs": [
+  {
+   "from": "Mosteiros",
+   "to": "SeteCidades",
+   "chip": false
+  },
+  {
+   "from": "SeteCidades",
+   "to": "RimW",
+   "chip": false
+  },
+  {
+   "from": "RimW",
+   "to": "RimN",
+   "chip": false
+  },
+  {
+   "from": "RimN",
+   "to": "Canario",
+   "chip": false
+  },
+  {
+   "from": "Canario",
+   "to": "Empadadas",
+   "chip": false
+  },
+  {
+   "from": "Empadadas",
+   "to": "Carvao",
+   "chip": false
+  },
+  {
+   "from": "Carvao",
+   "to": "CaldeiraVelha",
+   "mode": "transfer",
+   "chip": false
+  },
+  {
+   "from": "CaldeiraVelha",
+   "to": "Fogo",
+   "chip": false
+  },
+  {
+   "from": "Fogo",
+   "to": "Praia",
+   "chip": false
+  },
+  {
+   "from": "Praia",
+   "to": "VilaFranca",
+   "chip": false
+  },
+  {
+   "from": "VilaFranca",
+   "to": "Congro",
+   "chip": false
+  },
+  {
+   "from": "Congro",
+   "to": "FurnasLake",
+   "chip": false
+  },
+  {
+   "from": "FurnasLake",
+   "to": "Furnas",
+   "chip": false
+  },
+  {
+   "from": "Furnas",
+   "to": "Povoacao",
+   "chip": false
+  },
+  {
+   "from": "Povoacao",
+   "to": "Faial",
+   "chip": false
+  },
+  {
+   "from": "Faial",
+   "to": "Prego",
+   "chip": false
+  },
+  {
+   "from": "Prego",
+   "to": "Sanguinho",
+   "chip": false
+  },
+  {
+   "from": "Sanguinho",
+   "to": "Faial",
+   "chip": false
+  },
+  {
+   "from": "VaraStart",
+   "to": "PicoVara",
+   "chip": false
+  },
+  {
+   "from": "PicoVara",
+   "to": "VaraStart",
+   "chip": false
+  },
+  {
+   "from": "VaraStart",
+   "to": "Nordeste",
+   "chip": false
+  },
+  {
+   "from": "Nordeste",
+   "to": "Arnel",
+   "chip": false
+  },
+  {
+   "from": "Faial",
+   "to": "VaraStart",
+   "mode": "transfer",
+   "chip": false
+  }
+ ],
+ "places": [
+  {
+   "kind": "town",
+   "name": "Ponta Delgada",
+   "lat": 37.7396,
+   "lon": -25.6687,
+   "labelPos": "S"
+  },
+  {
+   "kind": "town",
+   "name": "Nordeste",
+   "lat": 37.8326,
+   "lon": -25.1471,
+   "labelPos": "N"
+  }
+ ],
+ "profileLabels": {
+  "Mosteiros": "",
+  "SeteCidades": "Sete Cidades",
+  "RimW": "",
+  "RimN": "",
+  "Canario": "Serra Devassa",
+  "Empadadas": "",
+  "Carvao": "",
+  "CaldeiraVelha": "Caldeira Velha",
+  "Fogo": "Lagoa do Fogo",
+  "Praia": "",
+  "VilaFranca": "Vila Franca",
+  "Congro": "Congro",
+  "FurnasLake": "",
+  "Furnas": "Furnas",
+  "Povoacao": "",
+  "Faial": "Faial da Terra",
+  "Prego": "",
+  "Sanguinho": "",
+  "VaraStart": "",
+  "PicoVara": "Pico da Vara",
+  "Nordeste": "Nordeste",
+  "Arnel": ""
+ },
+ "titleSize": 70
+}

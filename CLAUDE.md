@@ -129,6 +129,10 @@ Logo: the round badge with mountains and a trail (`public/img/logo.png`).
   2e069ecb-17c5-4516-831f-5aceefcbe44d), six day walks on official trails PR04, PRC02, PRC06, PRC09, Nordeste–Arnel, PRC07
   (53 km mapped; Sete Cidades routed via two hidden rim points). Photos: 20 Unsplash in `trektrailpics/Azores Trail`;
   Travelbase has no Azores photos. Pico da Vara: free online permit, authorised route from Santo António de Nordestinho.
+  The São Miguel Traverse (`sao-miguel-traverse`, 1 Dec 2026): unofficial 7-day crossing Mosteiros → Ponta do Arnel,
+  122 km walking (network routing with gentler road weights in the spec), two transfers drawn as `mode: transfer`
+  legs; render-map.js now takes `transferLabel` for the legend. Photos reuse the Azores Trail images. Budget beds named
+  in `nights` (hostels in Ponta Delgada; guesthouses elsewhere) are examples with typical prices, not checked rates.
   **Charles (30 Nov 2026): no need to ask him for permission, work fully automatically** (incl. Downloads clean-up).
   The profile script hides a stop when its `profileLabels` entry is "" and shows repeated labels once.
   Michael Brawn's Salkantay photos come from a Peruvian tour operator (branded shirts, their glass-dome camp).

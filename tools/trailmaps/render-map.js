@@ -139,7 +139,7 @@ cfg.legs.forEach(leg => {
 const legendItems = cfg.legend || [{ label: cfg.legendLabel || cfg.title, color: C.route },
   ...(altD ? [{ label: cfg.altLabel || 'Full route', color: C.arrow }] : []),
   ...(anySchematic && !cfg.schematic ? [{ label: 'Stage drawn approximately', color: C.route, dash: '2 13' }] : []),
-  ...(anyTransfer ? [{ label: 'Transfer', color: C.transfer, dash: '3 12' }] : [])];
+  ...(anyTransfer ? [{ label: cfg.transferLabel || 'Transfer', color: C.transfer, dash: '3 12' }] : [])];
 const lgW = Math.max(...legendItems.map(l => tw(l.label, 27))) + 150, lgH = legendItems.length * 44 + 30, lgX = W - 40 - lgW - (legendItems.length > 1 ? 0 : 120), lgY = H - 40 - lgH - (legendItems.length > 1 ? 70 : 0);
 boxes.push({ x1: lgX, y1: lgY, x2: lgX + lgW, y2: lgY + lgH });
 const legend = `<rect x="${lgX}" y="${lgY}" width="${lgW}" height="${lgH}" rx="10" fill="${C.paper}" opacity=".94"/>` + legendItems.map((l, i) => { const y = lgY + 37 + i * 44; return `<line x1="${lgX + 26}" y1="${y}" x2="${lgX + 96}" y2="${y}" stroke="${l.color}" stroke-width="${l.dash ? 5 : 7}" stroke-linecap="round"${l.dash ? ` stroke-dasharray="${l.dash}"` : ''}/><text class="legend" x="${lgX + 114}" y="${y}" dominant-baseline="central">${esc(l.label)}</text>`; }).join('');

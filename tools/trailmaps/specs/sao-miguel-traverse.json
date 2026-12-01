@@ -1,0 +1,240 @@
+{
+ "slug": "sao-miguel-traverse",
+ "box": 0.025,
+ "snap": 1.5,
+ "network": true,
+ "local": false,
+ "ratio": [
+  0.3,
+  3.5
+ ],
+ "weights": {
+  "track": 1.05,
+  "unclassified": 1.25,
+  "residential": 1.2,
+  "service": 1.3,
+  "tertiary": 1.6,
+  "secondary": 2.4,
+  "primary": 4
+ },
+ "stops": [
+  {
+   "name": "Mosteiros",
+   "lat": 37.8905,
+   "lon": -25.8203,
+   "q": "zzz"
+  },
+  {
+   "name": "SeteCidades",
+   "lat": 37.8628,
+   "lon": -25.7914,
+   "q": "zzz"
+  },
+  {
+   "name": "RimW",
+   "lat": 37.8744,
+   "lon": -25.8025,
+   "q": "zzz"
+  },
+  {
+   "name": "RimN",
+   "lat": 37.8816,
+   "lon": -25.7784,
+   "q": "zzz"
+  },
+  {
+   "name": "Canario",
+   "lat": 37.8457,
+   "lon": -25.7623,
+   "q": "zzz"
+  },
+  {
+   "name": "Empadadas",
+   "lat": 37.8251,
+   "lon": -25.7478,
+   "q": "zzz"
+  },
+  {
+   "name": "Carvao",
+   "lat": 37.8218,
+   "lon": -25.7389,
+   "q": "zzz"
+  },
+  {
+   "name": "CaldeiraVelha",
+   "lat": 37.7815,
+   "lon": -25.4995,
+   "q": "zzz"
+  },
+  {
+   "name": "Fogo",
+   "lat": 37.7647,
+   "lon": -25.4813,
+   "q": "zzz"
+  },
+  {
+   "name": "Praia",
+   "lat": 37.7324,
+   "lon": -25.4698,
+   "q": "zzz"
+  },
+  {
+   "name": "VilaFranca",
+   "lat": 37.7172,
+   "lon": -25.4335,
+   "q": "zzz"
+  },
+  {
+   "name": "Congro",
+   "lat": 37.7572,
+   "lon": -25.4089,
+   "q": "zzz"
+  },
+  {
+   "name": "FurnasLake",
+   "lat": 37.7614,
+   "lon": -25.3326,
+   "q": "zzz"
+  },
+  {
+   "name": "Furnas",
+   "lat": 37.7723,
+   "lon": -25.3127,
+   "q": "zzz"
+  },
+  {
+   "name": "Povoacao",
+   "lat": 37.7476,
+   "lon": -25.2462,
+   "q": "zzz"
+  },
+  {
+   "name": "Faial",
+   "lat": 37.7417,
+   "lon": -25.2028,
+   "q": "zzz"
+  },
+  {
+   "name": "Prego",
+   "lat": 37.7553,
+   "lon": -25.2103,
+   "q": "zzz"
+  },
+  {
+   "name": "PicoVara",
+   "lat": 37.8095,
+   "lon": -25.2112,
+   "q": "zzz"
+  },
+  {
+   "name": "VaraStart",
+   "lat": 37.8343,
+   "lon": -25.2174,
+   "q": "zzz"
+  },
+  {
+   "name": "Nordeste",
+   "lat": 37.8326,
+   "lon": -25.1471,
+   "q": "zzz"
+  },
+  {
+   "name": "Arnel",
+   "lat": 37.8236,
+   "lon": -25.1361,
+   "q": "zzz"
+  },
+  {
+   "name": "Sanguinho",
+   "lat": 37.7489,
+   "lon": -25.2058,
+   "q": "zzz"
+  }
+ ],
+ "stages": [
+  [
+   "Mosteiros",
+   "SeteCidades"
+  ],
+  [
+   "SeteCidades",
+   "RimW"
+  ],
+  [
+   "RimW",
+   "RimN"
+  ],
+  [
+   "RimN",
+   "Canario"
+  ],
+  [
+   "Canario",
+   "Empadadas"
+  ],
+  [
+   "Empadadas",
+   "Carvao"
+  ],
+  [
+   "CaldeiraVelha",
+   "Fogo"
+  ],
+  [
+   "Fogo",
+   "Praia"
+  ],
+  [
+   "Praia",
+   "VilaFranca"
+  ],
+  [
+   "VilaFranca",
+   "Congro"
+  ],
+  [
+   "Congro",
+   "FurnasLake"
+  ],
+  [
+   "FurnasLake",
+   "Furnas"
+  ],
+  [
+   "Furnas",
+   "Povoacao"
+  ],
+  [
+   "Povoacao",
+   "Faial"
+  ],
+  [
+   "Faial",
+   "Prego"
+  ],
+  [
+   "Prego",
+   "Sanguinho"
+  ],
+  [
+   "Sanguinho",
+   "Faial"
+  ],
+  [
+   "VaraStart",
+   "PicoVara"
+  ],
+  [
+   "PicoVara",
+   "VaraStart"
+  ],
+  [
+   "VaraStart",
+   "Nordeste"
+  ],
+  [
+   "Nordeste",
+   "Arnel"
+  ]
+ ]
+}
