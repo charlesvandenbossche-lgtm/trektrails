@@ -125,6 +125,10 @@ Logo: the round badge with mountains and a trail (`public/img/logo.png`).
   Francés → Cuernos → Chileno → Base Torres → Welcome Center (71.9 km mapped, network routing, all stages traced).
   Photos: 20 Unsplash in `trektrailpics/W Trek` (an Unsplash 'torres del paine' search also returns Fitz Roy shots from
   Argentina: check). Chile added, homepage tally now `countries=25`.
+  The Azores Trail (`azores-trail`, 1 Dec 2026): Charles's own São Miguel week (his page: claude.ai artifact
+  2e069ecb-17c5-4516-831f-5aceefcbe44d), six day walks on official trails PR04, PRC02, PRC06, PRC09, Nordeste–Arnel, PRC07
+  (53 km mapped; Sete Cidades routed via two hidden rim points). Photos: 20 Unsplash in `trektrailpics/Azores Trail`;
+  Travelbase has no Azores photos. Pico da Vara: free online permit, authorised route from Santo António de Nordestinho.
   **Charles (30 Nov 2026): no need to ask him for permission, work fully automatically** (incl. Downloads clean-up).
   The profile script hides a stop when its `profileLabels` entry is "" and shows repeated labels once.
   Michael Brawn's Salkantay photos come from a Peruvian tour operator (branded shirts, their glass-dome camp).

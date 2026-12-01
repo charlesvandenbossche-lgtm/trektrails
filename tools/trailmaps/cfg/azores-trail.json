@@ -1,0 +1,233 @@
+{
+ "slug": "azores-trail",
+ "title": "The Azores Trail",
+ "titleLines": [
+  "The Azores",
+  "Trail"
+ ],
+ "geo": "geo/azores-trail.json",
+ "autoPeaks": 0,
+ "autoTowns": 0,
+ "glyphs": 7,
+ "borders": false,
+ "legendLabel": "The Azores Trail (walking days)",
+ "size": [
+  1600,
+  820
+ ],
+ "titleCorner": "SW",
+ "stops": [
+  {
+   "name": "Mata do Canario",
+   "lat": 37.8457,
+   "lon": -25.7623,
+   "label": "1 · Sete Cidades rim",
+   "type": "start",
+   "labelPos": "E"
+  },
+  {
+   "name": "Rim north",
+   "lat": 37.8816,
+   "lon": -25.7784,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Rim west",
+   "lat": 37.8744,
+   "lon": -25.8025,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Sete Cidades",
+   "lat": 37.8628,
+   "lon": -25.7914,
+   "label": "",
+   "labelPos": "S",
+   "hidden": true
+  },
+  {
+   "name": "Praia",
+   "lat": 37.7324,
+   "lon": -25.4698,
+   "label": "2 · Lagoa do Fogo",
+   "labelPos": "S"
+  },
+  {
+   "name": "Lagoa do Fogo",
+   "lat": 37.7647,
+   "lon": -25.4813,
+   "label": "",
+   "labelPos": "N",
+   "hidden": true
+  },
+  {
+   "name": "Furnas lake",
+   "lat": 37.7614,
+   "lon": -25.3326,
+   "label": "3 · Furnas",
+   "labelPos": "S"
+  },
+  {
+   "name": "Pico do Ferro",
+   "lat": 37.7787,
+   "lon": -25.3239,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Faial da Terra",
+   "lat": 37.7417,
+   "lon": -25.2028,
+   "label": "4 · Salto do Prego",
+   "labelPos": "S"
+  },
+  {
+   "name": "Salto do Prego",
+   "lat": 37.7553,
+   "lon": -25.2103,
+   "label": "",
+   "labelPos": "W",
+   "hidden": true
+  },
+  {
+   "name": "Sanguinho",
+   "lat": 37.7489,
+   "lon": -25.2058,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Nordeste",
+   "lat": 37.8326,
+   "lon": -25.1471,
+   "label": "",
+   "labelPos": "N",
+   "hidden": true
+  },
+  {
+   "name": "Ponta do Arnel",
+   "lat": 37.8236,
+   "lon": -25.1361,
+   "label": "5 · Ponta do Arnel",
+   "labelPos": "N"
+  },
+  {
+   "name": "Pico da Vara start",
+   "lat": 37.8343,
+   "lon": -25.2174,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Pico da Vara",
+   "lat": 37.8094,
+   "lon": -25.2142,
+   "label": "6 · Pico da Vara 1,103 m",
+   "type": "end",
+   "labelPos": "W"
+  }
+ ],
+ "legs": [
+  {
+   "from": "Mata do Canario",
+   "to": "Rim north",
+   "chip": false
+  },
+  {
+   "from": "Rim north",
+   "to": "Rim west",
+   "chip": false
+  },
+  {
+   "from": "Rim west",
+   "to": "Sete Cidades",
+   "chip": false
+  },
+  {
+   "from": "Praia",
+   "to": "Lagoa do Fogo",
+   "chip": false
+  },
+  {
+   "from": "Furnas lake",
+   "to": "Pico do Ferro",
+   "chip": false
+  },
+  {
+   "from": "Pico do Ferro",
+   "to": "Furnas lake",
+   "chip": false
+  },
+  {
+   "from": "Faial da Terra",
+   "to": "Salto do Prego",
+   "chip": false
+  },
+  {
+   "from": "Salto do Prego",
+   "to": "Sanguinho",
+   "chip": false
+  },
+  {
+   "from": "Sanguinho",
+   "to": "Faial da Terra",
+   "chip": false
+  },
+  {
+   "from": "Nordeste",
+   "to": "Ponta do Arnel",
+   "chip": false
+  },
+  {
+   "from": "Ponta do Arnel",
+   "to": "Nordeste",
+   "chip": false
+  },
+  {
+   "from": "Pico da Vara start",
+   "to": "Pico da Vara",
+   "chip": false
+  },
+  {
+   "from": "Pico da Vara",
+   "to": "Pico da Vara start",
+   "chip": false
+  }
+ ],
+ "places": [
+  {
+   "kind": "town",
+   "name": "Ponta Delgada",
+   "lat": 37.7396,
+   "lon": -25.6687,
+   "labelPos": "S"
+  },
+  {
+   "kind": "minor",
+   "name": "Gorreana tea",
+   "lat": 37.8186,
+   "lon": -25.4002,
+   "labelPos": "N"
+  }
+ ],
+ "profileLabels": {
+  "Mata do Canario": "Mata do Canário",
+  "Rim north": "",
+  "Rim west": "",
+  "Sete Cidades": "Sete Cidades",
+  "Praia": "Praia",
+  "Lagoa do Fogo": "Lagoa do Fogo",
+  "Furnas lake": "Furnas",
+  "Pico do Ferro": "Pico do Ferro",
+  "Faial da Terra": "Faial da Terra",
+  "Salto do Prego": "Salto do Prego",
+  "Sanguinho": "",
+  "Nordeste": "Nordeste",
+  "Ponta do Arnel": "Arnel",
+  "Pico da Vara start": "",
+  "Pico da Vara": "Pico da Vara"
+ },
+ "margin": 110
+}

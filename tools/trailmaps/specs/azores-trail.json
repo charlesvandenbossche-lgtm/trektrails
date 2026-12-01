@@ -1,0 +1,157 @@
+{
+ "slug": "azores-trail",
+ "box": 0.02,
+ "snap": 1.0,
+ "network": true,
+ "local": false,
+ "ratio": [
+  0.5,
+  2.5
+ ],
+ "stops": [
+  {
+   "name": "Mata do Canario",
+   "lat": 37.8457,
+   "lon": -25.7623,
+   "q": "zzz"
+  },
+  {
+   "name": "Rim north",
+   "lat": 37.8816,
+   "lon": -25.7784,
+   "q": "zzz"
+  },
+  {
+   "name": "Rim west",
+   "lat": 37.8744,
+   "lon": -25.8025,
+   "q": "zzz"
+  },
+  {
+   "name": "Sete Cidades",
+   "lat": 37.8628,
+   "lon": -25.7914,
+   "q": "zzz"
+  },
+  {
+   "name": "Praia",
+   "lat": 37.7324,
+   "lon": -25.4698,
+   "q": "zzz"
+  },
+  {
+   "name": "Lagoa do Fogo",
+   "lat": 37.7647,
+   "lon": -25.4813,
+   "q": "zzz"
+  },
+  {
+   "name": "Furnas lake",
+   "lat": 37.7614,
+   "lon": -25.3326,
+   "q": "zzz"
+  },
+  {
+   "name": "Pico do Ferro",
+   "lat": 37.7787,
+   "lon": -25.3239,
+   "q": "zzz"
+  },
+  {
+   "name": "Faial da Terra",
+   "lat": 37.7417,
+   "lon": -25.2028,
+   "q": "zzz"
+  },
+  {
+   "name": "Salto do Prego",
+   "lat": 37.7553,
+   "lon": -25.2103,
+   "q": "zzz"
+  },
+  {
+   "name": "Sanguinho",
+   "lat": 37.7489,
+   "lon": -25.2058,
+   "q": "zzz"
+  },
+  {
+   "name": "Nordeste",
+   "lat": 37.8326,
+   "lon": -25.1471,
+   "q": "zzz"
+  },
+  {
+   "name": "Ponta do Arnel",
+   "lat": 37.8236,
+   "lon": -25.1361,
+   "q": "zzz"
+  },
+  {
+   "name": "Pico da Vara start",
+   "lat": 37.8343,
+   "lon": -25.2174,
+   "q": "zzz"
+  },
+  {
+   "name": "Pico da Vara",
+   "lat": 37.8094,
+   "lon": -25.2142,
+   "q": "zzz"
+  }
+ ],
+ "stages": [
+  [
+   "Mata do Canario",
+   "Rim north"
+  ],
+  [
+   "Rim north",
+   "Rim west"
+  ],
+  [
+   "Rim west",
+   "Sete Cidades"
+  ],
+  [
+   "Praia",
+   "Lagoa do Fogo"
+  ],
+  [
+   "Furnas lake",
+   "Pico do Ferro"
+  ],
+  [
+   "Pico do Ferro",
+   "Furnas lake"
+  ],
+  [
+   "Faial da Terra",
+   "Salto do Prego"
+  ],
+  [
+   "Salto do Prego",
+   "Sanguinho"
+  ],
+  [
+   "Sanguinho",
+   "Faial da Terra"
+  ],
+  [
+   "Nordeste",
+   "Ponta do Arnel"
+  ],
+  [
+   "Ponta do Arnel",
+   "Nordeste"
+  ],
+  [
+   "Pico da Vara start",
+   "Pico da Vara"
+  ],
+  [
+   "Pico da Vara",
+   "Pico da Vara start"
+  ]
+ ]
+}
