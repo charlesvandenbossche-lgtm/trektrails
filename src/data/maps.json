@@ -173,5 +173,10 @@
   "w": 1600,
   "h": 820,
   "note": "Solid line: walking. Dotted line: bus or taxi (Pico do Carvão to Caldeira Velha via Ponta Delgada, and Faial da Terra to the Pico da Vara trailhead via Nordeste)."
+ },
+ "engadin-trail": {
+  "w": 1200,
+  "h": 1300,
+  "note": "Solid line: walking. Dotted line: the Celerina–Marguns gondola, down at the end of day 2 and up at the start of day 3."
  }
 }

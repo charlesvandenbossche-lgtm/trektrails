@@ -1,0 +1,327 @@
+{
+ "slug": "engadin-trail",
+ "title": "The Engadin Trail",
+ "titleLines": [
+  "The Engadin",
+  "Trail"
+ ],
+ "geo": "geo/engadin-trail.json",
+ "autoPeaks": 0,
+ "autoTowns": 0,
+ "glyphs": 7,
+ "borders": false,
+ "legendLabel": "Walking",
+ "transferLabel": "Gondola (Marguns–Celerina)",
+ "size": [
+  1200,
+  1300
+ ],
+ "titleCorner": "NW",
+ "stops": [
+  {
+   "name": "Maloja",
+   "lat": 46.4016,
+   "lon": 9.6955,
+   "label": "Maloja · start",
+   "labelPos": "E",
+   "type": "start"
+  },
+  {
+   "name": "Grevasalvas",
+   "lat": 46.4237,
+   "lon": 9.7181,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Silvaplana",
+   "lat": 46.4599,
+   "lon": 9.7959,
+   "label": "1 · Silvaplana",
+   "labelPos": "S"
+  },
+  {
+   "name": "AlpSuvretta",
+   "lat": 46.4915,
+   "lon": 9.7945,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Corviglia",
+   "lat": 46.5082,
+   "lon": 9.8189,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Marguns",
+   "lat": 46.5158,
+   "lon": 9.8258,
+   "label": "2 · Marguns",
+   "labelPos": "W"
+  },
+  {
+   "name": "Celerina",
+   "lat": 46.5113,
+   "lon": 9.8605,
+   "label": "Celerina",
+   "labelPos": "SE"
+  },
+  {
+   "name": "Muntatsch",
+   "lat": 46.5445,
+   "lon": 9.8653,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Bever",
+   "lat": 46.5518,
+   "lon": 9.8891,
+   "label": "Bever",
+   "labelPos": "SE"
+  },
+  {
+   "name": "LaPunt",
+   "lat": 46.5789,
+   "lon": 9.924,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Pizzet",
+   "lat": 46.6006,
+   "lon": 9.9471,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Zuoz",
+   "lat": 46.6013,
+   "lon": 9.9608,
+   "label": "3 · Zuoz",
+   "labelPos": "SE"
+  },
+  {
+   "name": "Chapella",
+   "lat": 46.6333,
+   "lon": 10.0107,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Brail",
+   "lat": 46.6546,
+   "lon": 10.0347,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Zernez",
+   "lat": 46.698,
+   "lon": 10.0943,
+   "label": "4 · Zernez",
+   "labelPos": "SE"
+  },
+  {
+   "name": "Clus",
+   "lat": 46.7231,
+   "lon": 10.0853,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Susch",
+   "lat": 46.7494,
+   "lon": 10.0797,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Lavin",
+   "lat": 46.7697,
+   "lon": 10.1111,
+   "label": "5 · Lavin",
+   "labelPos": "SW"
+  },
+  {
+   "name": "Guarda",
+   "lat": 46.7754,
+   "lon": 10.1519,
+   "label": "6 · Guarda",
+   "labelPos": "SE",
+   "type": "end"
+  },
+  {
+   "name": "Lavinuoz",
+   "lat": 46.7929,
+   "lon": 10.0935,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Tuoi",
+   "lat": 46.8032,
+   "lon": 10.1443,
+   "label": "",
+   "hidden": true
+  }
+ ],
+ "legs": [
+  {
+   "from": "Maloja",
+   "to": "Grevasalvas",
+   "chip": false
+  },
+  {
+   "from": "Grevasalvas",
+   "to": "Silvaplana",
+   "chip": false
+  },
+  {
+   "from": "Silvaplana",
+   "to": "AlpSuvretta",
+   "chip": false
+  },
+  {
+   "from": "AlpSuvretta",
+   "to": "Corviglia",
+   "chip": false
+  },
+  {
+   "from": "Corviglia",
+   "to": "Marguns",
+   "chip": false
+  },
+  {
+   "from": "Marguns",
+   "to": "Muntatsch",
+   "chip": false
+  },
+  {
+   "from": "Muntatsch",
+   "to": "Bever",
+   "chip": false
+  },
+  {
+   "from": "Bever",
+   "to": "LaPunt",
+   "chip": false
+  },
+  {
+   "from": "LaPunt",
+   "to": "Pizzet",
+   "chip": false
+  },
+  {
+   "from": "Pizzet",
+   "to": "Zuoz",
+   "chip": false
+  },
+  {
+   "from": "Zuoz",
+   "to": "Chapella",
+   "chip": false
+  },
+  {
+   "from": "Chapella",
+   "to": "Brail",
+   "chip": false
+  },
+  {
+   "from": "Brail",
+   "to": "Zernez",
+   "chip": false
+  },
+  {
+   "from": "Zernez",
+   "to": "Clus",
+   "chip": false
+  },
+  {
+   "from": "Clus",
+   "to": "Susch",
+   "chip": false
+  },
+  {
+   "from": "Susch",
+   "to": "Lavin",
+   "chip": false
+  },
+  {
+   "from": "Lavin",
+   "to": "Lavinuoz",
+   "chip": false
+  },
+  {
+   "from": "Lavinuoz",
+   "to": "Tuoi",
+   "chip": false
+  },
+  {
+   "from": "Tuoi",
+   "to": "Guarda",
+   "chip": false
+  },
+  {
+   "from": "Marguns",
+   "to": "Celerina",
+   "mode": "transfer",
+   "chip": false
+  }
+ ],
+ "places": [
+  {
+   "kind": "town",
+   "name": "St. Moritz",
+   "lat": 46.4983,
+   "lon": 9.839,
+   "labelPos": "S"
+  },
+  {
+   "kind": "town",
+   "name": "Sils",
+   "lat": 46.4285,
+   "lon": 9.7605,
+   "labelPos": "S"
+  },
+  {
+   "kind": "peak",
+   "name": "Piz Bernina",
+   "ele": "4,049 m",
+   "lat": 46.3824,
+   "lon": 9.908
+  },
+  {
+   "kind": "minor",
+   "name": "Swiss National Park",
+   "lat": 46.66,
+   "lon": 10.17
+  }
+ ],
+ "profileLabels": {
+  "Maloja": "Maloja",
+  "Grevasalvas": "",
+  "Silvaplana": "Silvaplana",
+  "AlpSuvretta": "",
+  "Corviglia": "",
+  "Marguns": "Marguns",
+  "Celerina": "",
+  "Muntatsch": "",
+  "Bever": "Bever",
+  "LaPunt": "",
+  "Pizzet": "",
+  "Zuoz": "Zuoz",
+  "Chapella": "",
+  "Brail": "",
+  "Zernez": "Zernez",
+  "Clus": "",
+  "Susch": "Susch",
+  "Lavin": "Lavin",
+  "Lavinuoz": "",
+  "Tuoi": "",
+  "Guarda": "Guarda"
+ },
+ "margin": 150
+}

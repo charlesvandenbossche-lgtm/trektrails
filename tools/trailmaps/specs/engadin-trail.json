@@ -1,0 +1,217 @@
+{
+ "slug": "engadin-trail",
+ "box": 0.025,
+ "snap": 1.0,
+ "network": true,
+ "local": false,
+ "ratio": [
+  0.3,
+  3.5
+ ],
+ "stops": [
+  {
+   "name": "Maloja",
+   "lat": 46.4016,
+   "lon": 9.6955,
+   "q": "zzz"
+  },
+  {
+   "name": "Grevasalvas",
+   "lat": 46.4237,
+   "lon": 9.7181,
+   "q": "zzz"
+  },
+  {
+   "name": "Silvaplana",
+   "lat": 46.4599,
+   "lon": 9.7959,
+   "q": "zzz"
+  },
+  {
+   "name": "AlpSuvretta",
+   "lat": 46.4915,
+   "lon": 9.7945,
+   "q": "zzz"
+  },
+  {
+   "name": "Corviglia",
+   "lat": 46.5082,
+   "lon": 9.8189,
+   "q": "zzz"
+  },
+  {
+   "name": "Marguns",
+   "lat": 46.5158,
+   "lon": 9.8258,
+   "q": "zzz"
+  },
+  {
+   "name": "Celerina",
+   "lat": 46.5113,
+   "lon": 9.8605,
+   "q": "zzz"
+  },
+  {
+   "name": "Muntatsch",
+   "lat": 46.5445,
+   "lon": 9.8653,
+   "q": "zzz"
+  },
+  {
+   "name": "Bever",
+   "lat": 46.5518,
+   "lon": 9.8891,
+   "q": "zzz"
+  },
+  {
+   "name": "LaPunt",
+   "lat": 46.5789,
+   "lon": 9.924,
+   "q": "zzz"
+  },
+  {
+   "name": "Pizzet",
+   "lat": 46.6006,
+   "lon": 9.9471,
+   "q": "zzz"
+  },
+  {
+   "name": "Zuoz",
+   "lat": 46.6013,
+   "lon": 9.9608,
+   "q": "zzz"
+  },
+  {
+   "name": "Chapella",
+   "lat": 46.6333,
+   "lon": 10.0107,
+   "q": "zzz"
+  },
+  {
+   "name": "Brail",
+   "lat": 46.6546,
+   "lon": 10.0347,
+   "q": "zzz"
+  },
+  {
+   "name": "Zernez",
+   "lat": 46.698,
+   "lon": 10.0943,
+   "q": "zzz"
+  },
+  {
+   "name": "Clus",
+   "lat": 46.7231,
+   "lon": 10.0853,
+   "q": "zzz"
+  },
+  {
+   "name": "Susch",
+   "lat": 46.7494,
+   "lon": 10.0797,
+   "q": "zzz"
+  },
+  {
+   "name": "Lavin",
+   "lat": 46.7697,
+   "lon": 10.1111,
+   "q": "zzz"
+  },
+  {
+   "name": "Guarda",
+   "lat": 46.7754,
+   "lon": 10.1519,
+   "q": "zzz"
+  },
+  {
+   "name": "Lavinuoz",
+   "lat": 46.7929,
+   "lon": 10.0935,
+   "q": "zzz"
+  },
+  {
+   "name": "Tuoi",
+   "lat": 46.8032,
+   "lon": 10.1443,
+   "q": "zzz"
+  }
+ ],
+ "stages": [
+  [
+   "Maloja",
+   "Grevasalvas"
+  ],
+  [
+   "Grevasalvas",
+   "Silvaplana"
+  ],
+  [
+   "Silvaplana",
+   "AlpSuvretta"
+  ],
+  [
+   "AlpSuvretta",
+   "Corviglia"
+  ],
+  [
+   "Corviglia",
+   "Marguns"
+  ],
+  [
+   "Marguns",
+   "Muntatsch"
+  ],
+  [
+   "Muntatsch",
+   "Bever"
+  ],
+  [
+   "Bever",
+   "LaPunt"
+  ],
+  [
+   "LaPunt",
+   "Pizzet"
+  ],
+  [
+   "Pizzet",
+   "Zuoz"
+  ],
+  [
+   "Zuoz",
+   "Chapella"
+  ],
+  [
+   "Chapella",
+   "Brail"
+  ],
+  [
+   "Brail",
+   "Zernez"
+  ],
+  [
+   "Zernez",
+   "Clus"
+  ],
+  [
+   "Clus",
+   "Susch"
+  ],
+  [
+   "Susch",
+   "Lavin"
+  ],
+  [
+   "Lavin",
+   "Lavinuoz"
+  ],
+  [
+   "Lavinuoz",
+   "Tuoi"
+  ],
+  [
+   "Tuoi",
+   "Guarda"
+  ]
+ ]
+}

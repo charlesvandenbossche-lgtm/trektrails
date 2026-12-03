@@ -133,6 +133,10 @@ Logo: the round badge with mountains and a trail (`public/img/logo.png`).
   122 km walking (network routing with gentler road weights in the spec), two transfers drawn as `mode: transfer`
   legs; render-map.js now takes `transferLabel` for the legend. Photos reuse the Azores Trail images. Budget beds named
   in `nights` (hostels in Ponta Delgada; guesthouses elsewhere) are examples with typical prices, not checked rates.
+  The Engadin Trail (`engadin-trail`, 3 Dec 2026): Charles's six-day Via Engiadina (route 87) Maloja → Guarda, 88 km
+  mapped with network routing through official stage waypoints (OSM relations 2403479 and 4039340 follow lower variants);
+  day 6 forced over Val Lavinuoz/Val Tuoi. Celerina–Marguns gondola drawn as a transfer. Swiss OSM tiles are dense:
+  fetch-osm takes ~10 min, run it with nohup. Photos: 20 Unsplash in `trektrailpics/Engadin Trail`; Travelbase has none.
   **Charles (30 Nov 2026): no need to ask him for permission, work fully automatically** (incl. Downloads clean-up).
   The profile script hides a stop when its `profileLabels` entry is "" and shows repeated labels once.
   Michael Brawn's Salkantay photos come from a Peruvian tour operator (branded shirts, their glass-dome camp).
