@@ -183,5 +183,10 @@
   "w": 1200,
   "h": 1300,
   "note": "The six-day loop from Posada de Valdeón, traced on OpenStreetMap paths through the official hut stages. Day 4 goes round via Sotres instead of over Horcados Rojos."
+ },
+ "stevenson-trail": {
+  "w": 1000,
+  "h": 1500,
+  "note": "The GR70 from Le Puy-en-Velay to Saint-Jean-du-Gard in twelve stages, traced from the Chemin de Stevenson route in OpenStreetMap."
  }
 }

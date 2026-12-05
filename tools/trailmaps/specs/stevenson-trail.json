@@ -1,0 +1,153 @@
+{
+ "slug": "stevenson-trail",
+ "box": 0.03,
+ "snap": 3.0,
+ "ratio": [
+  0.3,
+  3.5
+ ],
+ "relations": [
+  7499883,
+  7500107,
+  7500197,
+  7500492,
+  7500636,
+  7500734,
+  7500898,
+  7501125,
+  7501509,
+  7501585,
+  15692999
+ ],
+ "only": true,
+ "stops": [
+  {
+   "name": "Le Puy-en-Velay",
+   "lat": 45.0434,
+   "lon": 3.885,
+   "q": "zzz"
+  },
+  {
+   "name": "Le Monastier-sur-Gazeille",
+   "lat": 44.9389,
+   "lon": 3.993,
+   "q": "zzz"
+  },
+  {
+   "name": "Le Bouchet-Saint-Nicolas",
+   "lat": 44.8889,
+   "lon": 3.7869,
+   "q": "zzz"
+  },
+  {
+   "name": "Pradelles",
+   "lat": 44.77,
+   "lon": 3.8833,
+   "q": "zzz"
+  },
+  {
+   "name": "Cheylard-l'Évêque",
+   "lat": 44.639,
+   "lon": 3.817,
+   "q": "zzz"
+  },
+  {
+   "name": "La Bastide-Puylaurent",
+   "lat": 44.5917,
+   "lon": 3.9078,
+   "q": "zzz"
+  },
+  {
+   "name": "Chasseradès",
+   "lat": 44.553,
+   "lon": 3.824,
+   "q": "zzz"
+  },
+  {
+   "name": "Le Bleymard",
+   "lat": 44.48,
+   "lon": 3.7333,
+   "q": "zzz"
+  },
+  {
+   "name": "Le Pont-de-Montvert",
+   "lat": 44.3667,
+   "lon": 3.75,
+   "q": "zzz"
+  },
+  {
+   "name": "Florac",
+   "lat": 44.324,
+   "lon": 3.593,
+   "q": "zzz"
+  },
+  {
+   "name": "Cassagnas",
+   "lat": 44.27,
+   "lon": 3.735,
+   "q": "zzz"
+  },
+  {
+   "name": "Saint-Germain-de-Calberte",
+   "lat": 44.217,
+   "lon": 3.809,
+   "q": "zzz"
+  },
+  {
+   "name": "Saint-Jean-du-Gard",
+   "lat": 44.105,
+   "lon": 3.885,
+   "q": "zzz"
+  }
+ ],
+ "stages": [
+  [
+   "Le Puy-en-Velay",
+   "Le Monastier-sur-Gazeille"
+  ],
+  [
+   "Le Monastier-sur-Gazeille",
+   "Le Bouchet-Saint-Nicolas"
+  ],
+  [
+   "Le Bouchet-Saint-Nicolas",
+   "Pradelles"
+  ],
+  [
+   "Pradelles",
+   "Cheylard-l'Évêque"
+  ],
+  [
+   "Cheylard-l'Évêque",
+   "La Bastide-Puylaurent"
+  ],
+  [
+   "La Bastide-Puylaurent",
+   "Chasseradès"
+  ],
+  [
+   "Chasseradès",
+   "Le Bleymard"
+  ],
+  [
+   "Le Bleymard",
+   "Le Pont-de-Montvert"
+  ],
+  [
+   "Le Pont-de-Montvert",
+   "Florac"
+  ],
+  [
+   "Florac",
+   "Cassagnas"
+  ],
+  [
+   "Cassagnas",
+   "Saint-Germain-de-Calberte"
+  ],
+  [
+   "Saint-Germain-de-Calberte",
+   "Saint-Jean-du-Gard"
+  ]
+ ]
+}

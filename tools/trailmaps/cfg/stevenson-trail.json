@@ -1,0 +1,214 @@
+{
+ "slug": "stevenson-trail",
+ "title": "The Stevenson Trail",
+ "titleLines": [
+  "The Stevenson",
+  "Trail"
+ ],
+ "geo": "geo/stevenson-trail.json",
+ "autoPeaks": 0,
+ "autoTowns": 0,
+ "glyphs": 7,
+ "borders": false,
+ "legendLabel": "GR70 walking route",
+ "size": [
+  1000,
+  1500
+ ],
+ "titleCorner": "NW",
+ "stops": [
+  {
+   "name": "Le Puy-en-Velay",
+   "lat": 45.0434,
+   "lon": 3.885,
+   "label": "Le Puy-en-Velay · start",
+   "labelPos": "E",
+   "type": "start"
+  },
+  {
+   "name": "Le Monastier-sur-Gazeille",
+   "lat": 44.9389,
+   "lon": 3.993,
+   "label": "1 · Le Monastier",
+   "labelPos": "E"
+  },
+  {
+   "name": "Le Bouchet-Saint-Nicolas",
+   "lat": 44.8889,
+   "lon": 3.7869,
+   "label": "2 · Le Bouchet-St-Nicolas",
+   "labelPos": "W"
+  },
+  {
+   "name": "Pradelles",
+   "lat": 44.77,
+   "lon": 3.8833,
+   "label": "3 · Pradelles",
+   "labelPos": "E"
+  },
+  {
+   "name": "Cheylard-l'Évêque",
+   "lat": 44.639,
+   "lon": 3.817,
+   "label": "4 · Cheylard-l'Évêque",
+   "labelPos": "W"
+  },
+  {
+   "name": "La Bastide-Puylaurent",
+   "lat": 44.5917,
+   "lon": 3.9078,
+   "label": "5 · La Bastide-Puylaurent",
+   "labelPos": "E"
+  },
+  {
+   "name": "Chasseradès",
+   "lat": 44.553,
+   "lon": 3.824,
+   "label": "6 · Chasseradès",
+   "labelPos": "W"
+  },
+  {
+   "name": "Le Bleymard",
+   "lat": 44.48,
+   "lon": 3.7333,
+   "label": "7 · Le Bleymard",
+   "labelPos": "W"
+  },
+  {
+   "name": "Le Pont-de-Montvert",
+   "lat": 44.3667,
+   "lon": 3.75,
+   "label": "8 · Le Pont-de-Montvert",
+   "labelPos": "E"
+  },
+  {
+   "name": "Florac",
+   "lat": 44.324,
+   "lon": 3.593,
+   "label": "9 · Florac",
+   "labelPos": "W"
+  },
+  {
+   "name": "Cassagnas",
+   "lat": 44.27,
+   "lon": 3.735,
+   "label": "10 · Cassagnas",
+   "labelPos": "E"
+  },
+  {
+   "name": "Saint-Germain-de-Calberte",
+   "lat": 44.217,
+   "lon": 3.809,
+   "label": "11 · St-Germain-de-Calberte",
+   "labelPos": "E"
+  },
+  {
+   "name": "Saint-Jean-du-Gard",
+   "lat": 44.105,
+   "lon": 3.885,
+   "label": "12 · Saint-Jean-du-Gard",
+   "labelPos": "W"
+  }
+ ],
+ "legs": [
+  {
+   "from": "Le Puy-en-Velay",
+   "to": "Le Monastier-sur-Gazeille",
+   "chip": false
+  },
+  {
+   "from": "Le Monastier-sur-Gazeille",
+   "to": "Le Bouchet-Saint-Nicolas",
+   "chip": false
+  },
+  {
+   "from": "Le Bouchet-Saint-Nicolas",
+   "to": "Pradelles",
+   "chip": false
+  },
+  {
+   "from": "Pradelles",
+   "to": "Cheylard-l'Évêque",
+   "chip": false
+  },
+  {
+   "from": "Cheylard-l'Évêque",
+   "to": "La Bastide-Puylaurent",
+   "chip": false
+  },
+  {
+   "from": "La Bastide-Puylaurent",
+   "to": "Chasseradès",
+   "chip": false
+  },
+  {
+   "from": "Chasseradès",
+   "to": "Le Bleymard",
+   "chip": false
+  },
+  {
+   "from": "Le Bleymard",
+   "to": "Le Pont-de-Montvert",
+   "chip": false
+  },
+  {
+   "from": "Le Pont-de-Montvert",
+   "to": "Florac",
+   "chip": false
+  },
+  {
+   "from": "Florac",
+   "to": "Cassagnas",
+   "chip": false
+  },
+  {
+   "from": "Cassagnas",
+   "to": "Saint-Germain-de-Calberte",
+   "chip": false
+  },
+  {
+   "from": "Saint-Germain-de-Calberte",
+   "to": "Saint-Jean-du-Gard",
+   "chip": false
+  }
+ ],
+ "places": [
+  {
+   "kind": "peak",
+   "name": "Mont Lozère",
+   "ele": "1,699 m",
+   "lat": 44.4278,
+   "lon": 3.7569,
+   "labelPos": "W"
+  },
+  {
+   "kind": "town",
+   "name": "Langogne",
+   "lat": 44.7275,
+   "lon": 3.8553,
+   "labelPos": "W"
+  },
+  {
+   "kind": "minor",
+   "name": "Cévennes National Park",
+   "lat": 44.25,
+   "lon": 3.65
+  }
+ ],
+ "profileLabels": {
+  "Le Puy-en-Velay": "Le Puy",
+  "Le Monastier-sur-Gazeille": "Le Monastier",
+  "Le Bouchet-Saint-Nicolas": "Le Bouchet",
+  "Pradelles": "Pradelles",
+  "Cheylard-l'Évêque": "Cheylard",
+  "La Bastide-Puylaurent": "La Bastide",
+  "Chasseradès": "Chasseradès",
+  "Le Bleymard": "",
+  "Le Pont-de-Montvert": "Pont-de-Montvert",
+  "Florac": "Florac",
+  "Cassagnas": "Cassagnas",
+  "Saint-Germain-de-Calberte": "",
+  "Saint-Jean-du-Gard": "St-Jean-du-Gard"
+ },
+ "margin": 150
+}

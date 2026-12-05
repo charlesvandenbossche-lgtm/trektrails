@@ -141,6 +141,9 @@ Logo: the round badge with mountains and a trail (`public/img/logo.png`).
   Ario → Cares → Bulnes → Urriellu → Sotres → Áliva → El Cable → Liordes → Collado Jermoso → Posada (85 km mapped, network
   routing; El Cable–Liordes needs the waypoint 43.1598,-4.8282). Avoids Horcados Rojos (handrail removed). Day 2 climb is
   inflated by gorge DEM noise (noted in the text). Photos: 20 Unsplash in `trektrailpics/Picos de Europa`.
+  The Stevenson Trail (`stevenson-trail`, 5 Dec 2026): full GR70 Le Puy-en-Velay → Saint-Jean-du-Gard in 12 stages,
+  247 km mapped from the GR70 sub-relations (superroute 223039; Liaison 1, Parts 1–9 and Part 9/2 = 15692999, `only: true`).
+  Photos: 20 Unsplash in `trektrailpics/Stevenson Trail` (U13/U14 are probably Tarn gorges, used without a place name).
   **Charles (30 Nov 2026): no need to ask him for permission, work fully automatically** (incl. Downloads clean-up).
   The profile script hides a stop when its `profileLabels` entry is "" and shows repeated labels once.
   Michael Brawn's Salkantay photos come from a Peruvian tour operator (branded shirts, their glass-dome camp).
