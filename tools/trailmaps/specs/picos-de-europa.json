@@ -1,0 +1,251 @@
+{
+ "slug": "picos-de-europa",
+ "box": 0.025,
+ "snap": 1.0,
+ "network": true,
+ "local": false,
+ "ratio": [
+  0.3,
+  3.5
+ ],
+ "stops": [
+  {
+   "name": "Posada",
+   "lat": 43.1515,
+   "lon": -4.919,
+   "q": "zzz"
+  },
+  {
+   "name": "Cordinanes",
+   "lat": 43.168,
+   "lon": -4.9032,
+   "q": "zzz"
+  },
+  {
+   "name": "Chorco",
+   "lat": 43.1831,
+   "lon": -4.9037,
+   "q": "zzz"
+  },
+  {
+   "name": "Cain",
+   "lat": 43.2134,
+   "lon": -4.9052,
+   "q": "zzz"
+  },
+  {
+   "name": "TreaTop",
+   "lat": 43.2302,
+   "lon": -4.8962,
+   "q": "zzz"
+  },
+  {
+   "name": "Ario",
+   "lat": 43.2435,
+   "lon": -4.9229,
+   "q": "zzz"
+  },
+  {
+   "name": "Oston",
+   "lat": 43.2482,
+   "lon": -4.8978,
+   "q": "zzz"
+  },
+  {
+   "name": "Culiembro",
+   "lat": 43.2375,
+   "lon": -4.8872,
+   "q": "zzz"
+  },
+  {
+   "name": "Poncebos",
+   "lat": 43.2577,
+   "lon": -4.8303,
+   "q": "zzz"
+  },
+  {
+   "name": "Bulnes",
+   "lat": 43.2353,
+   "lon": -4.8197,
+   "q": "zzz"
+  },
+  {
+   "name": "Pandebano",
+   "lat": 43.2326,
+   "lon": -4.7869,
+   "q": "zzz"
+  },
+  {
+   "name": "Terenosa",
+   "lat": 43.2271,
+   "lon": -4.7928,
+   "q": "zzz"
+  },
+  {
+   "name": "Urriellu",
+   "lat": 43.2029,
+   "lon": -4.8213,
+   "q": "zzz"
+  },
+  {
+   "name": "Sotres",
+   "lat": 43.2331,
+   "lon": -4.7492,
+   "q": "zzz"
+  },
+  {
+   "name": "VegasSotres",
+   "lat": 43.2056,
+   "lon": -4.7665,
+   "q": "zzz"
+  },
+  {
+   "name": "Aliva",
+   "lat": 43.1677,
+   "lon": -4.7869,
+   "q": "zzz"
+  },
+  {
+   "name": "Cable",
+   "lat": 43.1541,
+   "lon": -4.8049,
+   "q": "zzz"
+  },
+  {
+   "name": "SinTierra",
+   "lat": 43.1598,
+   "lon": -4.8282,
+   "q": "zzz"
+  },
+  {
+   "name": "Liordes",
+   "lat": 43.1519,
+   "lon": -4.8454,
+   "q": "zzz"
+  },
+  {
+   "name": "Jermoso",
+   "lat": 43.173,
+   "lon": -4.8692,
+   "q": "zzz"
+  },
+  {
+   "name": "Terenosa2",
+   "lat": 43.2271,
+   "lon": -4.7928,
+   "q": "zzz"
+  },
+  {
+   "name": "Pandebano2",
+   "lat": 43.2326,
+   "lon": -4.7869,
+   "q": "zzz"
+  },
+  {
+   "name": "Cordinanes2",
+   "lat": 43.168,
+   "lon": -4.9032,
+   "q": "zzz"
+  },
+  {
+   "name": "Posada2",
+   "lat": 43.1515,
+   "lon": -4.919,
+   "q": "zzz"
+  }
+ ],
+ "stages": [
+  [
+   "Posada",
+   "Cordinanes"
+  ],
+  [
+   "Cordinanes",
+   "Chorco"
+  ],
+  [
+   "Chorco",
+   "Cain"
+  ],
+  [
+   "Cain",
+   "TreaTop"
+  ],
+  [
+   "TreaTop",
+   "Ario"
+  ],
+  [
+   "Ario",
+   "Oston"
+  ],
+  [
+   "Oston",
+   "Culiembro"
+  ],
+  [
+   "Culiembro",
+   "Poncebos"
+  ],
+  [
+   "Poncebos",
+   "Bulnes"
+  ],
+  [
+   "Bulnes",
+   "Pandebano"
+  ],
+  [
+   "Pandebano",
+   "Terenosa"
+  ],
+  [
+   "Terenosa",
+   "Urriellu"
+  ],
+  [
+   "Urriellu",
+   "Terenosa2"
+  ],
+  [
+   "Terenosa2",
+   "Pandebano2"
+  ],
+  [
+   "Pandebano2",
+   "Sotres"
+  ],
+  [
+   "Sotres",
+   "VegasSotres"
+  ],
+  [
+   "VegasSotres",
+   "Aliva"
+  ],
+  [
+   "Aliva",
+   "Cable"
+  ],
+  [
+   "Cable",
+   "SinTierra"
+  ],
+  [
+   "SinTierra",
+   "Liordes"
+  ],
+  [
+   "Liordes",
+   "Jermoso"
+  ],
+  [
+   "Jermoso",
+   "Cordinanes2"
+  ],
+  [
+   "Cordinanes2",
+   "Posada2"
+  ]
+ ]
+}

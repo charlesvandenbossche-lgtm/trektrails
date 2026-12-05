@@ -1,0 +1,364 @@
+{
+ "slug": "picos-de-europa",
+ "title": "Picos de Europa",
+ "titleLines": [
+  "Picos de",
+  "Europa"
+ ],
+ "geo": "geo/picos-de-europa.json",
+ "autoPeaks": 0,
+ "autoTowns": 0,
+ "glyphs": 7,
+ "borders": false,
+ "legendLabel": "Walking",
+ "size": [
+  1200,
+  1300
+ ],
+ "titleCorner": "NE",
+ "stops": [
+  {
+   "name": "Posada",
+   "lat": 43.1515,
+   "lon": -4.919,
+   "label": "Posada de Valdeón · start/end",
+   "labelPos": "E",
+   "type": "start"
+  },
+  {
+   "name": "Cordinanes",
+   "lat": 43.168,
+   "lon": -4.9032,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Chorco",
+   "lat": 43.1831,
+   "lon": -4.9037,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Cain",
+   "lat": 43.2134,
+   "lon": -4.9052,
+   "label": "Caín",
+   "labelPos": "W"
+  },
+  {
+   "name": "TreaTop",
+   "lat": 43.2302,
+   "lon": -4.8962,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Ario",
+   "lat": 43.2435,
+   "lon": -4.9229,
+   "label": "1 · Vega de Ario",
+   "labelPos": "E"
+  },
+  {
+   "name": "Oston",
+   "lat": 43.2482,
+   "lon": -4.8978,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Culiembro",
+   "lat": 43.2375,
+   "lon": -4.8872,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Poncebos",
+   "lat": 43.2577,
+   "lon": -4.8303,
+   "label": "Poncebos",
+   "labelPos": "N"
+  },
+  {
+   "name": "Bulnes",
+   "lat": 43.2353,
+   "lon": -4.8197,
+   "label": "2 · Bulnes",
+   "labelPos": "SW"
+  },
+  {
+   "name": "Pandebano",
+   "lat": 43.2326,
+   "lon": -4.7869,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Terenosa",
+   "lat": 43.2271,
+   "lon": -4.7928,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Urriellu",
+   "lat": 43.2029,
+   "lon": -4.8213,
+   "label": "3 · Vega de Urriellu",
+   "labelPos": "SW"
+  },
+  {
+   "name": "Sotres",
+   "lat": 43.2331,
+   "lon": -4.7492,
+   "label": "Sotres",
+   "labelPos": "E"
+  },
+  {
+   "name": "VegasSotres",
+   "lat": 43.2056,
+   "lon": -4.7665,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Aliva",
+   "lat": 43.1677,
+   "lon": -4.7869,
+   "label": "4 · Áliva",
+   "labelPos": "E"
+  },
+  {
+   "name": "Cable",
+   "lat": 43.1541,
+   "lon": -4.8049,
+   "label": "El Cable",
+   "labelPos": "E"
+  },
+  {
+   "name": "SinTierra",
+   "lat": 43.1598,
+   "lon": -4.8282,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Liordes",
+   "lat": 43.1519,
+   "lon": -4.8454,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Jermoso",
+   "lat": 43.173,
+   "lon": -4.8692,
+   "label": "5 · Collado Jermoso",
+   "labelPos": "N"
+  },
+  {
+   "name": "Terenosa2",
+   "lat": 43.2271,
+   "lon": -4.7928,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Pandebano2",
+   "lat": 43.2326,
+   "lon": -4.7869,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Cordinanes2",
+   "lat": 43.168,
+   "lon": -4.9032,
+   "label": "",
+   "hidden": true
+  },
+  {
+   "name": "Posada2",
+   "lat": 43.1515,
+   "lon": -4.919,
+   "label": "",
+   "hidden": true
+  }
+ ],
+ "legs": [
+  {
+   "from": "Posada",
+   "to": "Cordinanes",
+   "chip": false
+  },
+  {
+   "from": "Cordinanes",
+   "to": "Chorco",
+   "chip": false
+  },
+  {
+   "from": "Chorco",
+   "to": "Cain",
+   "chip": false
+  },
+  {
+   "from": "Cain",
+   "to": "TreaTop",
+   "chip": false
+  },
+  {
+   "from": "TreaTop",
+   "to": "Ario",
+   "chip": false
+  },
+  {
+   "from": "Ario",
+   "to": "Oston",
+   "chip": false
+  },
+  {
+   "from": "Oston",
+   "to": "Culiembro",
+   "chip": false
+  },
+  {
+   "from": "Culiembro",
+   "to": "Poncebos",
+   "chip": false
+  },
+  {
+   "from": "Poncebos",
+   "to": "Bulnes",
+   "chip": false
+  },
+  {
+   "from": "Bulnes",
+   "to": "Pandebano",
+   "chip": false
+  },
+  {
+   "from": "Pandebano",
+   "to": "Terenosa",
+   "chip": false
+  },
+  {
+   "from": "Terenosa",
+   "to": "Urriellu",
+   "chip": false
+  },
+  {
+   "from": "Urriellu",
+   "to": "Terenosa2",
+   "chip": false
+  },
+  {
+   "from": "Terenosa2",
+   "to": "Pandebano2",
+   "chip": false
+  },
+  {
+   "from": "Pandebano2",
+   "to": "Sotres",
+   "chip": false
+  },
+  {
+   "from": "Sotres",
+   "to": "VegasSotres",
+   "chip": false
+  },
+  {
+   "from": "VegasSotres",
+   "to": "Aliva",
+   "chip": false
+  },
+  {
+   "from": "Aliva",
+   "to": "Cable",
+   "chip": false
+  },
+  {
+   "from": "Cable",
+   "to": "SinTierra",
+   "chip": false
+  },
+  {
+   "from": "SinTierra",
+   "to": "Liordes",
+   "chip": false
+  },
+  {
+   "from": "Liordes",
+   "to": "Jermoso",
+   "chip": false
+  },
+  {
+   "from": "Jermoso",
+   "to": "Cordinanes2",
+   "chip": false
+  },
+  {
+   "from": "Cordinanes2",
+   "to": "Posada2",
+   "chip": false
+  }
+ ],
+ "places": [
+  {
+   "kind": "peak",
+   "name": "Torre Cerredo",
+   "ele": "2,648 m",
+   "lat": 43.1977,
+   "lon": -4.8525
+  },
+  {
+   "kind": "peak",
+   "name": "Picu Urriellu",
+   "ele": "2,519 m",
+   "lat": 43.2008,
+   "lon": -4.8177,
+   "labelPos": "E"
+  },
+  {
+   "kind": "town",
+   "name": "Fuente Dé",
+   "lat": 43.1443,
+   "lon": -4.8127,
+   "labelPos": "S"
+  },
+  {
+   "kind": "minor",
+   "name": "Cares Gorge",
+   "lat": 43.248,
+   "lon": -4.862
+  }
+ ],
+ "profileLabels": {
+  "Posada": "Posada de Valdeón",
+  "Cordinanes": "",
+  "Chorco": "",
+  "Cain": "Caín",
+  "TreaTop": "",
+  "Ario": "Vega de Ario",
+  "Oston": "",
+  "Culiembro": "",
+  "Poncebos": "Poncebos",
+  "Bulnes": "Bulnes",
+  "Pandebano": "",
+  "Terenosa": "",
+  "Urriellu": "Urriellu",
+  "Sotres": "Sotres",
+  "VegasSotres": "",
+  "Aliva": "Áliva",
+  "Cable": "",
+  "SinTierra": "",
+  "Liordes": "",
+  "Jermoso": "Jermoso",
+  "Terenosa2": "",
+  "Pandebano2": "",
+  "Cordinanes2": "",
+  "Posada2": "Posada"
+ },
+ "margin": 150
+}

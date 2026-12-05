@@ -17,7 +17,7 @@ const LL = {
   'amalfi-trail': [40.62, 14.48],
   'sardinia-trail': [40.15, 9.58],
   'lycian-way': [36.45, 29.85],
-  'w-trek': [-51.0, -73.0], 'azores-trail': [37.78, -25.5], 'sao-miguel-traverse': [37.83, -25.3], 'engadin-trail': [46.62, 9.98], 'annapurna-circuit': [28.6, 84.1],
+  'w-trek': [-51.0, -73.0], 'azores-trail': [37.78, -25.5], 'sao-miguel-traverse': [37.83, -25.3], 'engadin-trail': [46.62, 9.98], 'picos-de-europa': [43.2, -4.85], 'annapurna-circuit': [28.6, 84.1],
   'alta-via-1': [46.25, 12.3], 'pacific-crest-trail': [40.5, -121.5], 'arizona-trail': [34.2, -111.4], 'reunion-trail': [-21.13, 55.53],
 };
 const EUROPE = { w: -26, e: 47, s: 26, n: 71.5 };

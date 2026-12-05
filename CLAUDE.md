@@ -137,6 +137,10 @@ Logo: the round badge with mountains and a trail (`public/img/logo.png`).
   mapped with network routing through official stage waypoints (OSM relations 2403479 and 4039340 follow lower variants);
   day 6 forced over Val Lavinuoz/Val Tuoi. Celerina–Marguns gondola drawn as a transfer. Swiss OSM tiles are dense:
   fetch-osm takes ~10 min, run it with nohup. Photos: 20 Unsplash in `trektrailpics/Engadin Trail`; Travelbase has none.
+  Picos de Europa (`picos-de-europa`, 5 Dec 2026): six-day hut loop Posada de Valdeón → Caín → Canal de Trea → Vega de
+  Ario → Cares → Bulnes → Urriellu → Sotres → Áliva → El Cable → Liordes → Collado Jermoso → Posada (85 km mapped, network
+  routing; El Cable–Liordes needs the waypoint 43.1598,-4.8282). Avoids Horcados Rojos (handrail removed). Day 2 climb is
+  inflated by gorge DEM noise (noted in the text). Photos: 20 Unsplash in `trektrailpics/Picos de Europa`.
   **Charles (30 Nov 2026): no need to ask him for permission, work fully automatically** (incl. Downloads clean-up).
   The profile script hides a stop when its `profileLabels` entry is "" and shows repeated labels once.
   Michael Brawn's Salkantay photos come from a Peruvian tour operator (branded shirts, their glass-dome camp).
