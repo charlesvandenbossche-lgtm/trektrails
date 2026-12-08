@@ -1,0 +1,109 @@
+{
+ "slug": "fishermens-trail",
+ "title": "The Fishermen's Trail",
+ "titleLines": [
+  "The Fishermen's",
+  "Trail"
+ ],
+ "geo": "geo/fishermens-trail.json",
+ "autoPeaks": 0,
+ "autoTowns": 0,
+ "glyphs": 5,
+ "borders": false,
+ "legendLabel": "Walking",
+ "size": [
+  1000,
+  1400
+ ],
+ "titleCorner": "NE",
+ "stops": [
+  {
+   "name": "Porto Covo",
+   "lat": 37.8525,
+   "lon": -8.792,
+   "label": "Porto Covo · start",
+   "labelPos": "E",
+   "type": "start"
+  },
+  {
+   "name": "Milfontes",
+   "lat": 37.7245,
+   "lon": -8.7825,
+   "label": "1 · Vila Nova de Milfontes",
+   "labelPos": "E"
+  },
+  {
+   "name": "Almograve",
+   "lat": 37.653,
+   "lon": -8.7935,
+   "label": "2 · Almograve",
+   "labelPos": "E"
+  },
+  {
+   "name": "Zambujeira",
+   "lat": 37.5245,
+   "lon": -8.786,
+   "label": "3 · Zambujeira do Mar",
+   "labelPos": "E"
+  },
+  {
+   "name": "Odeceixe",
+   "lat": 37.4405,
+   "lon": -8.7705,
+   "label": "4 · Odeceixe",
+   "labelPos": "E"
+  }
+ ],
+ "legs": [
+  {
+   "from": "Porto Covo",
+   "to": "Milfontes",
+   "chip": false
+  },
+  {
+   "from": "Milfontes",
+   "to": "Almograve",
+   "chip": false
+  },
+  {
+   "from": "Almograve",
+   "to": "Zambujeira",
+   "chip": false
+  },
+  {
+   "from": "Zambujeira",
+   "to": "Odeceixe",
+   "chip": false
+  }
+ ],
+ "places": [
+  {
+   "kind": "minor",
+   "name": "Cabo Sardão",
+   "lat": 37.5975,
+   "lon": -8.8165,
+   "labelPos": "W"
+  },
+  {
+   "kind": "minor",
+   "name": "Ilha do Pessegueiro",
+   "lat": 37.833,
+   "lon": -8.799,
+   "labelPos": "W"
+  },
+  {
+   "kind": "minor",
+   "name": "Mira river",
+   "lat": 37.718,
+   "lon": -8.76
+  }
+ ],
+ "profileLabels": {
+  "Porto Covo": "Porto Covo",
+  "Milfontes": "Milfontes",
+  "Almograve": "Almograve",
+  "Zambujeira": "Zambujeira",
+  "Odeceixe": "Odeceixe"
+ },
+ "margin": 150
+}

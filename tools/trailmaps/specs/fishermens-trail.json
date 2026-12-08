@@ -1,0 +1,67 @@
+{
+ "slug": "fishermens-trail",
+ "box": 0.025,
+ "snap": 2.0,
+ "local": false,
+ "ratio": [
+  0.3,
+  3.5
+ ],
+ "stops": [
+  {
+   "name": "Porto Covo",
+   "lat": 37.8525,
+   "lon": -8.792,
+   "q": "zzz"
+  },
+  {
+   "name": "Milfontes",
+   "lat": 37.7245,
+   "lon": -8.7825,
+   "q": "zzz"
+  },
+  {
+   "name": "Almograve",
+   "lat": 37.653,
+   "lon": -8.7935,
+   "q": "zzz"
+  },
+  {
+   "name": "Zambujeira",
+   "lat": 37.5245,
+   "lon": -8.786,
+   "q": "zzz"
+  },
+  {
+   "name": "Odeceixe",
+   "lat": 37.4405,
+   "lon": -8.7705,
+   "q": "zzz"
+  }
+ ],
+ "stages": [
+  [
+   "Porto Covo",
+   "Milfontes"
+  ],
+  [
+   "Milfontes",
+   "Almograve"
+  ],
+  [
+   "Almograve",
+   "Zambujeira"
+  ],
+  [
+   "Zambujeira",
+   "Odeceixe"
+  ]
+ ],
+ "relations": [
+  20810602,
+  20810603,
+  20810601,
+  20810600
+ ],
+ "only": true
+}

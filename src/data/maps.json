@@ -188,5 +188,10 @@
   "w": 1000,
   "h": 1500,
   "note": "The GR70 from Le Puy-en-Velay to Saint-Jean-du-Gard in twelve stages, traced from the Chemin de Stevenson route in OpenStreetMap."
+ },
+ "fishermens-trail": {
+  "w": 1000,
+  "h": 1400,
+  "note": "The four original stages of the Fishermen's Trail, traced from the Rota Vicentina routes in OpenStreetMap. Near Amália beach the trail currently follows a marked detour inland."
  }
 }
