@@ -145,8 +145,8 @@ Logo: the round badge with mountains and a trail (`public/img/logo.png`).
   247 km mapped from the GR70 sub-relations (superroute 223039; Liaison 1, Parts 1–9 and Part 9/2 = 15692999, `only: true`).
   Photos: 20 Unsplash in `trektrailpics/Stevenson Trail` (U13/U14 are probably Tarn gorges, used without a place name).
   The Fishermen's Trail (`fishermens-trail`, 8 Dec 2026): the four original Rota Vicentina stages Porto Covo → Odeceixe,
-  73 km from OSM relations 20810602/20810603/20810601/20810600 (`only: true`). Published without photos (img null)
-  because Claude in Chrome was disconnected; still to add 20 Unsplash photos (`trektrailpics/Fishermen's Trail`).
+  73 km from OSM relations 20810602/20810603/20810601/20810600 (`only: true`). Photos: 20 Unsplash in
+  `trektrailpics/Fishermen's Trail` (added 9 Dec; Chrome had been signed in to the wrong account).
   **Charles (30 Nov 2026): no need to ask him for permission, work fully automatically** (incl. Downloads clean-up).
   The profile script hides a stop when its `profileLabels` entry is "" and shows repeated labels once.
   Michael Brawn's Salkantay photos come from a Peruvian tour operator (branded shirts, their glass-dome camp).
