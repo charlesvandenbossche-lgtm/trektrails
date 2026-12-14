@@ -147,6 +147,10 @@ Logo: the round badge with mountains and a trail (`public/img/logo.png`).
   The Fishermen's Trail (`fishermens-trail`, 8 Dec 2026): the four original Rota Vicentina stages Porto Covo → Odeceixe,
   73 km from OSM relations 20810602/20810603/20810601/20810600 (`only: true`). Photos: 20 Unsplash in
   `trektrailpics/Fishermen's Trail` (added 9 Dec; Chrome had been signed in to the wrong account).
+  Two longer variants (14 Dec 2026): `fishermens-trail-sagres` (Porto Covo → Sagres, 9 stages, 168 km) and
+  `fishermens-trail-lagos` (São Torpes → Lagos, 13 stages, 219 km), from superroute 20810829 (13 stage relations
+  20810605, 602, 603, 601, 600, 599 … 592). 20 more Unsplash photos (U21–U40, Algarve) in the same folder. The three
+  pages link to each other via `compare`.
   **Charles (30 Nov 2026): no need to ask him for permission, work fully automatically** (incl. Downloads clean-up).
   The profile script hides a stop when its `profileLabels` entry is "" and shows repeated labels once.
   Michael Brawn's Salkantay photos come from a Peruvian tour operator (branded shirts, their glass-dome camp).

@@ -1,0 +1,221 @@
+{
+ "slug": "fishermens-trail-lagos",
+ "title": "The Fishermen's Trail: full route",
+ "titleLines": [
+  "The Fishermen's Trail",
+  "Full route"
+ ],
+ "geo": "geo/fishermens-trail-lagos.json",
+ "autoPeaks": 0,
+ "autoTowns": 0,
+ "glyphs": 5,
+ "borders": false,
+ "legendLabel": "Walking",
+ "size": [
+  1300,
+  1500
+ ],
+ "titleCorner": "NE",
+ "stops": [
+  {
+   "name": "São Torpes",
+   "lat": 37.932,
+   "lon": -8.801,
+   "label": "São Torpes · start",
+   "labelPos": "E",
+   "type": "start"
+  },
+  {
+   "name": "Porto Covo",
+   "lat": 37.8525,
+   "lon": -8.792,
+   "label": "1 · Porto Covo",
+   "labelPos": "E"
+  },
+  {
+   "name": "Milfontes",
+   "lat": 37.7245,
+   "lon": -8.7825,
+   "label": "2 · Vila Nova de Milfontes",
+   "labelPos": "E"
+  },
+  {
+   "name": "Almograve",
+   "lat": 37.653,
+   "lon": -8.7935,
+   "label": "3 · Almograve",
+   "labelPos": "E"
+  },
+  {
+   "name": "Zambujeira",
+   "lat": 37.5245,
+   "lon": -8.786,
+   "label": "4 · Zambujeira do Mar",
+   "labelPos": "E"
+  },
+  {
+   "name": "Odeceixe",
+   "lat": 37.4405,
+   "lon": -8.7705,
+   "label": "5 · Odeceixe",
+   "labelPos": "E"
+  },
+  {
+   "name": "Aljezur",
+   "lat": 37.3185,
+   "lon": -8.803,
+   "label": "6 · Aljezur",
+   "labelPos": "E"
+  },
+  {
+   "name": "Arrifana",
+   "lat": 37.2925,
+   "lon": -8.864,
+   "label": "7 · Arrifana",
+   "labelPos": "W"
+  },
+  {
+   "name": "Carrapateira",
+   "lat": 37.1925,
+   "lon": -8.904,
+   "label": "8 · Carrapateira",
+   "labelPos": "W"
+  },
+  {
+   "name": "Vila do Bispo",
+   "lat": 37.083,
+   "lon": -8.9115,
+   "label": "9 · Vila do Bispo",
+   "labelPos": "W"
+  },
+  {
+   "name": "Sagres",
+   "lat": 37.0085,
+   "lon": -8.94,
+   "label": "10 · Sagres",
+   "labelPos": "S"
+  },
+  {
+   "name": "Salema",
+   "lat": 37.065,
+   "lon": -8.8225,
+   "label": "11 · Salema",
+   "labelPos": "S"
+  },
+  {
+   "name": "Luz",
+   "lat": 37.087,
+   "lon": -8.729,
+   "label": "12 · Luz",
+   "labelPos": "N"
+  },
+  {
+   "name": "Lagos",
+   "lat": 37.102,
+   "lon": -8.673,
+   "label": "13 · Lagos",
+   "labelPos": "E"
+  }
+ ],
+ "legs": [
+  {
+   "from": "São Torpes",
+   "to": "Porto Covo",
+   "chip": false
+  },
+  {
+   "from": "Porto Covo",
+   "to": "Milfontes",
+   "chip": false
+  },
+  {
+   "from": "Milfontes",
+   "to": "Almograve",
+   "chip": false
+  },
+  {
+   "from": "Almograve",
+   "to": "Zambujeira",
+   "chip": false
+  },
+  {
+   "from": "Zambujeira",
+   "to": "Odeceixe",
+   "chip": false
+  },
+  {
+   "from": "Odeceixe",
+   "to": "Aljezur",
+   "chip": false
+  },
+  {
+   "from": "Aljezur",
+   "to": "Arrifana",
+   "chip": false
+  },
+  {
+   "from": "Arrifana",
+   "to": "Carrapateira",
+   "chip": false
+  },
+  {
+   "from": "Carrapateira",
+   "to": "Vila do Bispo",
+   "chip": false
+  },
+  {
+   "from": "Vila do Bispo",
+   "to": "Sagres",
+   "chip": false
+  },
+  {
+   "from": "Sagres",
+   "to": "Salema",
+   "chip": false
+  },
+  {
+   "from": "Salema",
+   "to": "Luz",
+   "chip": false
+  },
+  {
+   "from": "Luz",
+   "to": "Lagos",
+   "chip": false
+  }
+ ],
+ "places": [
+  {
+   "kind": "minor",
+   "name": "Cabo de São Vicente",
+   "lat": 37.023,
+   "lon": -8.996,
+   "labelPos": "W"
+  },
+  {
+   "kind": "minor",
+   "name": "Cabo Sardão",
+   "lat": 37.5975,
+   "lon": -8.8165,
+   "labelPos": "W"
+  }
+ ],
+ "profileLabels": {
+  "São Torpes": "São Torpes",
+  "Porto Covo": "Porto Covo",
+  "Milfontes": "Milfontes",
+  "Almograve": "Almograve",
+  "Zambujeira": "Zambujeira",
+  "Odeceixe": "Odeceixe",
+  "Aljezur": "Aljezur",
+  "Arrifana": "Arrifana",
+  "Carrapateira": "Carrapateira",
+  "Vila do Bispo": "Vila do Bispo",
+  "Sagres": "Sagres",
+  "Salema": "Salema",
+  "Luz": "Luz",
+  "Lagos": "Lagos"
+ },
+ "margin": 150,
+ "titleSize": 62
+}

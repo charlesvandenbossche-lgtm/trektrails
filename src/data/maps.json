@@ -193,5 +193,15 @@
   "w": 1000,
   "h": 1400,
   "note": "The four original stages of the Fishermen's Trail, traced from the Rota Vicentina routes in OpenStreetMap. Near Amália beach the trail currently follows a marked detour inland."
+ },
+ "fishermens-trail-sagres": {
+  "w": 1000,
+  "h": 1500,
+  "note": "Porto Covo to Sagres in nine stages, traced from the Rota Vicentina Fishermen's Trail routes in OpenStreetMap."
+ },
+ "fishermens-trail-lagos": {
+  "w": 1300,
+  "h": 1500,
+  "note": "The full Fishermen's Trail, São Torpes to Lagos in thirteen stages, traced from the Rota Vicentina routes in OpenStreetMap."
  }
 }

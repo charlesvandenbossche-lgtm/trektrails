@@ -1,0 +1,165 @@
+{
+ "slug": "fishermens-trail-lagos",
+ "box": 0.03,
+ "snap": 2.5,
+ "ratio": [
+  0.3,
+  3.5
+ ],
+ "relations": [
+  20810605,
+  20810602,
+  20810603,
+  20810601,
+  20810600,
+  20810599,
+  20810598,
+  20810597,
+  20810596,
+  20810595,
+  20810594,
+  20810593,
+  20810592
+ ],
+ "only": true,
+ "stops": [
+  {
+   "name": "São Torpes",
+   "lat": 37.932,
+   "lon": -8.801,
+   "q": "zzz"
+  },
+  {
+   "name": "Porto Covo",
+   "lat": 37.8525,
+   "lon": -8.792,
+   "q": "zzz"
+  },
+  {
+   "name": "Milfontes",
+   "lat": 37.7245,
+   "lon": -8.7825,
+   "q": "zzz"
+  },
+  {
+   "name": "Almograve",
+   "lat": 37.653,
+   "lon": -8.7935,
+   "q": "zzz"
+  },
+  {
+   "name": "Zambujeira",
+   "lat": 37.5245,
+   "lon": -8.786,
+   "q": "zzz"
+  },
+  {
+   "name": "Odeceixe",
+   "lat": 37.4405,
+   "lon": -8.7705,
+   "q": "zzz"
+  },
+  {
+   "name": "Aljezur",
+   "lat": 37.3185,
+   "lon": -8.803,
+   "q": "zzz"
+  },
+  {
+   "name": "Arrifana",
+   "lat": 37.2925,
+   "lon": -8.864,
+   "q": "zzz"
+  },
+  {
+   "name": "Carrapateira",
+   "lat": 37.1925,
+   "lon": -8.904,
+   "q": "zzz"
+  },
+  {
+   "name": "Vila do Bispo",
+   "lat": 37.083,
+   "lon": -8.9115,
+   "q": "zzz"
+  },
+  {
+   "name": "Sagres",
+   "lat": 37.0085,
+   "lon": -8.94,
+   "q": "zzz"
+  },
+  {
+   "name": "Salema",
+   "lat": 37.065,
+   "lon": -8.8225,
+   "q": "zzz"
+  },
+  {
+   "name": "Luz",
+   "lat": 37.087,
+   "lon": -8.729,
+   "q": "zzz"
+  },
+  {
+   "name": "Lagos",
+   "lat": 37.102,
+   "lon": -8.673,
+   "q": "zzz"
+  }
+ ],
+ "stages": [
+  [
+   "São Torpes",
+   "Porto Covo"
+  ],
+  [
+   "Porto Covo",
+   "Milfontes"
+  ],
+  [
+   "Milfontes",
+   "Almograve"
+  ],
+  [
+   "Almograve",
+   "Zambujeira"
+  ],
+  [
+   "Zambujeira",
+   "Odeceixe"
+  ],
+  [
+   "Odeceixe",
+   "Aljezur"
+  ],
+  [
+   "Aljezur",
+   "Arrifana"
+  ],
+  [
+   "Arrifana",
+   "Carrapateira"
+  ],
+  [
+   "Carrapateira",
+   "Vila do Bispo"
+  ],
+  [
+   "Vila do Bispo",
+   "Sagres"
+  ],
+  [
+   "Sagres",
+   "Salema"
+  ],
+  [
+   "Salema",
+   "Luz"
+  ],
+  [
+   "Luz",
+   "Lagos"
+  ]
+ ]
+}
